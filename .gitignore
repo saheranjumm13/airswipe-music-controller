@@ -1,0 +1,7 @@
+venv/
+.cache
+.vscode/
+__pycache__/
+separated/
+*.mp3
+*.wav
