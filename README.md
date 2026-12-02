@@ -85,6 +85,30 @@ python --version
 
 It should say `Python 3.11.x`.
 
+
+## Layer mixer (optional)
+
+Play a song with each instrument controllable by gestures.
+
+1. Put any song in the project folder and name it `song.mp3`.
+2. Split it into stems:
+```
+pip install demucs soundfile
+demucs -n htdemucs_6s song.mp3
+```
+3. Run the mixer:
+```
+python gesture_layer_mixer.py --debug
+```
+
+| Gesture | Action |
+|---|---|
+| Index + middle finger over a layer box | Select that layer |
+| Thumb + index pinch | Change the selected layer's volume |
+| Fist | Play / pause everything |
+
+Songs and stems are not included in this repo (copyright and file size).
+
 ### 4. Install the libraries
 
 ```bash
